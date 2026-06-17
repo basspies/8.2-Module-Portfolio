@@ -1,0 +1,92 @@
+<svg viewBox="0 0 600 480" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tmBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06141a"/>
+      <stop offset="100%" stop-color="#030a0d"/>
+    </linearGradient>
+    <linearGradient id="tmPanel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0d2129"/>
+      <stop offset="100%" stop-color="#071319"/>
+    </linearGradient>
+    <filter id="tmBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="600" height="480" fill="url(#tmBg)"/>
+  <circle cx="300" cy="40" r="120" fill="#22d3ee" opacity="0.10" filter="url(#tmBlur)"/>
+  <circle cx="80" cy="440" r="100" fill="#38bdf8" opacity="0.10" filter="url(#tmBlur)"/>
+
+  <!-- panel 1 -->
+  <g>
+    <rect x="80" y="60" width="190" height="360" rx="12" fill="url(#tmPanel)" stroke="#163945" stroke-width="1.4"/>
+    <rect x="98" y="80" width="60" height="8" rx="4" fill="#2dd4bf" opacity="0.7"/>
+    <circle cx="244" cy="84" r="4" fill="#38bdf8"/>
+    <circle cx="256" cy="84" r="4" fill="#38bdf8" opacity="0.5"/>
+
+    <rect x="98" y="104" width="154" height="20" rx="5" fill="#0a1b21" stroke="#1c4450" stroke-width="1"/>
+
+    <rect x="98" y="138" width="40" height="7" rx="3.5" fill="#2c5a66"/>
+    <g>
+      <rect x="98" y="154" width="154" height="34" rx="6" fill="#0a1b21"/>
+      <rect x="108" y="164" width="80" height="6" rx="3" fill="#3a7080"/>
+      <rect x="108" y="174" width="50" height="5" rx="2.5" fill="#1c4450"/>
+    </g>
+    <g>
+      <rect x="98" y="196" width="154" height="34" rx="6" fill="#0a1b21"/>
+      <rect x="108" y="206" width="100" height="6" rx="3" fill="#3a7080"/>
+      <rect x="108" y="216" width="60" height="5" rx="2.5" fill="#1c4450"/>
+    </g>
+
+    <rect x="98" y="246" width="40" height="7" rx="3.5" fill="#2c5a66"/>
+    <g>
+      <rect x="98" y="262" width="154" height="34" rx="6" fill="#0a1b21"/>
+      <rect x="108" y="272" width="70" height="6" rx="3" fill="#3a7080"/>
+      <rect x="108" y="282" width="90" height="5" rx="2.5" fill="#1c4450"/>
+    </g>
+    <g>
+      <rect x="98" y="304" width="154" height="34" rx="6" fill="#0a1b21"/>
+      <rect x="108" y="314" width="55" height="6" rx="3" fill="#3a7080"/>
+      <rect x="108" y="324" width="75" height="5" rx="2.5" fill="#1c4450"/>
+    </g>
+  </g>
+
+  <!-- panel 2 -->
+  <g>
+    <rect x="300" y="60" width="220" height="360" rx="12" fill="url(#tmPanel)" stroke="#163945" stroke-width="1.4"/>
+    <rect x="318" y="80" width="50" height="8" rx="4" fill="#2dd4bf" opacity="0.7"/>
+    <circle cx="484" cy="84" r="4" fill="#38bdf8"/>
+    <circle cx="496" cy="84" r="4" fill="#38bdf8" opacity="0.5"/>
+
+    <rect x="318" y="104" width="184" height="20" rx="5" fill="#0a1b21" stroke="#1c4450" stroke-width="1"/>
+
+    <g>
+      <rect x="318" y="138" width="184" height="34" rx="6" fill="#0a1b21"/>
+      <rect x="328" y="148" width="90" height="6" rx="3" fill="#2c5a66"/>
+      <rect x="328" y="158" width="60" height="5" rx="2.5" fill="#1c4450"/>
+    </g>
+
+    <!-- highlighted active row -->
+    <g>
+      <rect x="318" y="180" width="184" height="38" rx="6" fill="#0e7490"/>
+      <rect x="328" y="191" width="100" height="7" rx="3.5" fill="#e0fbff"/>
+      <rect x="328" y="203" width="70" height="5" rx="2.5" fill="#a5f3fc"/>
+    </g>
+
+    <g>
+      <rect x="318" y="226" width="184" height="34" rx="6" fill="#0a1b21"/>
+      <rect x="328" y="236" width="80" height="6" rx="3" fill="#2c5a66"/>
+      <rect x="328" y="246" width="50" height="5" rx="2.5" fill="#1c4450"/>
+    </g>
+    <g>
+      <rect x="318" y="268" width="184" height="34" rx="6" fill="#0a1b21"/>
+      <rect x="328" y="278" width="65" height="6" rx="3" fill="#2c5a66"/>
+      <rect x="328" y="288" width="95" height="5" rx="2.5" fill="#1c4450"/>
+    </g>
+    <g>
+      <rect x="318" y="310" width="184" height="34" rx="6" fill="#0a1b21"/>
+      <rect x="328" y="320" width="110" height="6" rx="3" fill="#2c5a66"/>
+      <rect x="328" y="330" width="40" height="5" rx="2.5" fill="#1c4450"/>
+    </g>
+  </g>
+</svg>
