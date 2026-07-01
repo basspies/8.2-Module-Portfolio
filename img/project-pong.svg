@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400">
+  <rect width="640" height="400" fill="#0a0a0a"/>
+  <rect x="8" y="8" width="624" height="384" fill="none" stroke="#262832" stroke-width="2"/>
+
+  <g stroke="#3a3d47" stroke-width="4" stroke-dasharray="10 12">
+    <line x1="320" y1="20" x2="320" y2="380"/>
+  </g>
+
+  <rect x="40" y="150" width="10" height="70" rx="2" fill="#f1f2f5"/>
+  <rect x="590" y="220" width="10" height="70" rx="2" fill="#f1f2f5"/>
+
+  <circle cx="360" cy="190" r="7" fill="#7c74f0"/>
+
+  <text x="90" y="60" font-family="'JetBrains Mono', monospace" font-weight="700" font-size="34" fill="#f1f2f5">01</text>
+  <text x="520" y="60" font-family="'JetBrains Mono', monospace" font-weight="700" font-size="34" fill="#f1f2f5">04</text>
+
+  <text x="320" y="350" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="13" letter-spacing="4" fill="#6b6e78">PONG — VITE + CANVAS</text>
+</svg>
